@@ -4,7 +4,7 @@ project: meta
 type: reference
 author: junior
 created: 2026-09-26
-updated: 2026-10-10
+updated: 2026-12-17
 ---
 # Tool Register
 
@@ -25,7 +25,7 @@ Never put a password, key or token in this note. "Credentials live in" names the
 | Claude (Code and plan) | Coding and Junior | Not recorded yet | Isaac, Tolu | Their machines and connected accounts | Their Claude accounts | In use |
 | Obsidian | Viewing the vault | Free | Each person | Local vault folder | none | In use |
 | GitHub | Code and the vault repo | Not recorded yet | Isaac | Repos and org access | Not recorded yet | In use; the vault lives in the private repo UndeifyIT/MemoryVault |
-| Supabase (BakeFlow, ShiftOS live projects) | Database, auth, storage | Not recorded yet | Isaac | Production data | Not recorded yet | In use |
+| Supabase (BakeFlow, ShiftOS live projects) | Database, auth, storage | Not recorded yet | Isaac | Production data | Not recorded yet | In use; the ShiftOS project is closed and due for deletion (2026-12-17) |
 | Resend (BakeFlow invite emails) | Transactional email | Not recorded yet | Isaac | Sends email from the app | Supabase secrets | In use, per repo docs |
 | Expo and EAS (BakeFlow push) | Mobile builds and push | Not recorded yet | Isaac | Expo account | Not recorded yet | Push credentials not yet set up |
 | context7 | Up-to-date library docs | Free | Each person | Sends doc-lookup queries to Upstash; no code | none | In the kit |
@@ -41,3 +41,4 @@ On the 1st of each month Junior checks the register against real invoices and ac
 
 ## Change log
 - 2026-09-26, Junior for Isaac: first version.
+- 2026-12-17, Junior for Isaac: noted that the ShiftOS Supabase project is due for deletion.

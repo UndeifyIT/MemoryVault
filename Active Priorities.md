@@ -48,16 +48,8 @@ The detail for every item below is in [[NOW Status]], [[NOW Security Findings]] 
 - [ ] Confirm or correct the BakeFlow Status and Architecture drafts (Isaac). See [[BakeFlow Status]].
 
 #### ShiftOS
-Checked against GitHub `main` and production on 2026-10-13: the audit fixes in PRs #29–#37 are merged, and the production backend runs the latest `main` (`59801cf`). See [[ShiftOS Status]].
-- [ ] Confirm in the Supabase dashboard that migrations 075–081 are applied to production. Confirm that Render's `DATABASE_URL` uses the new backend role from H10 (the username only, never the password) (Isaac or Tolu).
-- [ ] Fix the audit findings not covered by PRs #29–#37. Covered so far: C1, H1–H3, H5–H13, M1, M2, M10, M11, M14, M18, M19, M21, M23, M26, L9, L16, L19. Do H4 first (protect `main`), then M25 (get production's schema back into Git and find where `074_extend_admin_role` came from) (Isaac to approve; Engineering).
-- [ ] Run the dashboard checks 1–17 listed in the repo's findings.md (Isaac or Tolu). Status unknown.
-- [ ] Mark the merged fixes in the repo's `audit/.../fixes.md`, which still says nothing was applied. Decide whether `audit/` stays tracked now that the repo is private (Engineering).
-- [ ] Delete the orphan Render service `shiftos-backend` after checking what secrets it holds (Isaac).
-- [ ] Two Batch 4 decisions only Isaac can make. H8 shipped self-scoped leave reads: is that the intended answer to "should a Supervisor see a peer's leave reason"? And M17: how long an offboarded employee's attendance, leave and photo are kept. Both block making the privacy policy true.
-- [ ] Confirm or correct the ShiftOS Status and Architecture drafts (Isaac).
-- [ ] Marketing P0 before any traffic (Isaac decides, Junior or Tolu builds): pick the name and a domain we control, since `shiftos.app` is another company's product and receives our hello@ and privacy@ email; and make the demo and newsletter forms store leads, with a bot check and rate limit (both discard submissions today). See [[ShiftOS Marketing Review]].
-- [ ] Decide ShiftOS pricing (Isaac): the pricing page and PF-012 disagree, and nothing in code enforces plans or takes payment.
+Parked and permanently closed (Isaac, 2026-12-17). Only the shutdown is left; the audit-fix, pricing and marketing items were dropped with the closure. See [[ShiftOS Status]].
+- [ ] ShiftOS shutdown (Isaac; proposed date 24 Dec): decide whether to export any data, then delete the Supabase project (it holds personal data), delete the Render services (check what secrets `shiftos-backend` holds first) and the Vercel project, revoke the keys they used (database, OpenAI), and archive the GitHub repo.
 
 #### Lingora
 **On hold until further notice (Isaac, 2026-10-14)** while NOW goes first; resume when there is data on user need (expected end of 2026 or early 2027). The items below wait; none is cancelled. See [[Lingora Status]].

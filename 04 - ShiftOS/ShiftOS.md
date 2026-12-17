@@ -1,12 +1,14 @@
 ---
-status: active
+status: parked
 project: shiftos
 type: index
 author: junior
 created: 2026-09-26
-updated: 2026-09-28
+updated: 2026-12-17
 ---
 # ShiftOS
+
+Parked and permanently closed (Isaac, 2026-12-17). Shutdown still open; see [[ShiftOS Status]].
 
 GitHub: https://github.com/UndeifyIT/ShiftOS. Isaac's local copy: `C:\Users\HP\ShiftOS-main` (machine-specific, other machines differ).
 

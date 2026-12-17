@@ -4,7 +4,7 @@ project: meta
 type: plan
 author: junior
 created: 2026-09-26
-updated: 2026-10-21
+updated: 2026-12-17
 ---
 # Marketing Hub
 
@@ -19,7 +19,7 @@ Not recorded yet. List each account with its handle and who runs it. Never recor
 ## Content pillars
 - **Build in public:** short updates on what shipped and what broke, from the vault's project Logs.
 - **Security for founders:** plain-language tips from the Security Register, which fits a company that sells secure software.
-- **Stories from the products:** what BakeFlow and ShiftOS solve, told through real problems bakeries and shift workers face, with no invented users or numbers.
+- **Stories from the products:** what BakeFlow solves, told through real problems bakeries face, with no invented users or numbers.
 - **Nigerian tech angle:** building a startup in Nigeria, honestly.
 
 ## Content calendar
@@ -43,3 +43,4 @@ Add one row per week. Track a few numbers only: reach, new followers, sign-ups o
 - 2026-09-26, Junior for Isaac: first version.
 - 2026-10-13, Junior for Isaac: Isaac confirmed this is still on (quiet-note check).
 - 2026-10-21, Junior for Isaac: Isaac locked the draft.
+- 2026-12-17, Junior for Isaac: removed ShiftOS from product stories (closed).

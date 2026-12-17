@@ -1,10 +1,10 @@
 ---
-status: active
+status: parked
 project: shiftos
 type: reference
 author: junior
 created: 2026-09-28
-updated: 2026-10-21
+updated: 2026-12-17
 ---
 # ShiftOS Marketing Review
 
