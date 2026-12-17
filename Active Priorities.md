@@ -39,6 +39,7 @@ The detail for every item below is in [[NOW Status]], [[NOW Security Findings]] 
 - [ ] NOW capacity and beta timing: answer capacity and area (T1, T2); recruit founding posters at least 14 days before the beta (0007); set the beta start date once the build date is known (Isaac). See [[NOW Status]].
 
 #### YouTube Channel
+- [ ] YouTube Channel EP001 v1 (rendered 2026-12-17): watch it and give changes, approve or reject the character staging fixes, pick voices, and give the word to commit the pipeline (Isaac). See [[YouTube Channel Status]].
 - [ ] YouTube Channel: decide Undeify-branded or separate brand, give the Builder's name; approve Junior's repo scaffold; verify the ThinkPad (real GPU, no BIOS lock) before buying (Isaac). See [[YouTube Channel Status]].
 
 #### MindBridge

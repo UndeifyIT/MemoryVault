@@ -4,7 +4,7 @@ project: youtube
 type: reference
 author: junior
 created: 2026-10-30
-updated: 2026-11-01
+updated: 2026-12-17
 ---
 # YouTube Channel Architecture
 
@@ -27,3 +27,9 @@ How episodes get made: two characters and one set are built once in code with th
 - **Accounts and credentials:** none yet. API keys (for example ElevenLabs) go in a gitignored `.env` kept outside the folder the render server serves; record where logins are stored, never the values.
 - **Security notes:** channel accounts are a prime hijacking target, often through fake sponsorship emails carrying malware: two-step sign-in with a passkey or security key, a Brand Account with a second manager, never open sponsor attachments on the work machine. The render server binds to 127.0.0.1 and must not serve dotfiles; Chrome's debugging port stays local with a throwaway profile. Pin three.js and use a lockfile. Screen recordings for tutorials can leak keys and URLs: scan before publishing.
 - **Open questions:** see [[YouTube Channel Status]].
+
+## Render pipeline (built 2026-12-17, uncommitted)
+- `node tools/build.mjs <episode>` makes voices, timing, subtitles and the audio mix; `node tools/render.mjs <episode> stills|full` renders through headless Chrome and ffmpeg. Needs Node 22+ and ffmpeg.
+- On Isaac's OMEN laptop, Chrome renders on the Intel graphics chip; forcing the RTX 4050 with `--force_high_performance_gpu` broke WebGL. A 26 s episode rendered in under 2 minutes.
+- **Kokoro** (`kokoro-js`, free, runs locally) is the prototype voice. Licence reported as Apache-2.0 (Unverified).
+- **Sculta** (github.com/wrong-nebula/sculta, GPL-3.0, npm `sculta-3d` 0.4.7) is trialled for props only: it models 3D shapes from code and does not generate video. It runs from a separate folder outside the repo; only the `.glb` and its source script go into the episode. Its npm package was first published 2026-12-07, so pin the version; do not use its pipe-to-shell installer or agent setup prompt.

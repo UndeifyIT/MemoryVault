@@ -4,7 +4,7 @@ project: youtube
 type: reference
 author: junior
 created: 2026-10-30
-updated: 2026-11-01
+updated: 2026-12-17
 ---
 # YouTube Channel Status
 
@@ -23,6 +23,9 @@ Planning stage: the concept is written up and Junior has proposed a production p
 ## Where we stopped
 
 ### Isaac
+**2026-12-17 (Junior for Isaac, on Isaac's OMEN laptop):** the first video exists: EP001 "The Startup Dream" v1, 26 s, 1080x1920, at `Videos/undeify-channel/` on that machine. Pipeline built (`tools/build.mjs`, `tools/render.mjs`, `lib/film.html`, `lib/scene.js`, `episodes/ep001-startup-dream/`) in the local clone `Documents/undeify/youtube-channel`, **not committed or pushed**. Voices are placeholders (free Kokoro, local). Next: Isaac watches it, then decides on the staging fixes (head position, mouth, raised arms; in `lib/scene.js`, not yet in `lib/characters/`), the voices, and whether to commit. Not run: the skill's motion, grounding and golden-frame checks; no depth of field.
+
+**Earlier:**
 Isaac chose the three.js pipeline with code-built characters (see [[YouTube Channel Renderer Decision]], 2026-10-30). On Isaac's go, Junior set up the repo (2026-10-30; Isaac committed it): our own skill `.claude/skills/builder-ai-reel/SKILL.md` (rewritten from the third-party file, Claude branding removed), `CHARACTER_BIBLE.md` v0.1 draft (the single source of truth for both characters), a repo `CLAUDE.md`, `.gitignore`, `.env.example`, `config/voices.json`, `golden/README.md` and an audio licence register; concept images moved to `assets/concept/`. Bible now v0.2 with Junior's name and limbs. Isaac confirmed the "Junior runs on Claude" wording and committed and pushed the repo setup himself (latest `a870356`, checked 2026-10-30). Phase A started: Junior drafted `docs/channel-strategy.md` (audience, hooks, next step, measurement) and three pilot scripts in `episodes/` (all uncommitted, Isaac edits). Audience decided: builders in Africa first (see [[YouTube Channel Audience Decision]]). The Builder keeps his concept look and sounds American; Isaac picks both voices later from ElevenLabs or a better provider. Next: Isaac edits the scripts and runs the EP002 experiment; Pilot 2 needs Isaac's real landing-page experiment; ThinkPad purchase and its pre-purchase checks are on Isaac.
 
 ### Tolu
