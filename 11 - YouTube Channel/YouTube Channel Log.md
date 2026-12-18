@@ -24,3 +24,4 @@ created: 2026-10-30
 2026-12-17 | junior | First video rendered (EP001 v1, 26 s) with a new render pipeline and a Sculta-made unicorn prop; uncommitted | n/a
 2026-12-18 | junior | Repository audit and proposed Blender studio architecture for the new direction (branch refactor/cinematic-video-studio, uncommitted) | n/a
 2026-12-18 | isaac | Scenes built live through Blender MCP instead of scripts; MCP for Blender 2.6.7 set up with telemetry off and safe mode on (uncommitted) | n/a
+2026-12-18 | junior | Studio core and render pipeline built and tested (phases 2 and 3); old channel and EP001 pipeline moved to legacy/; found the GitHub repo is public. Committed locally, not pushed | ab6f28a
