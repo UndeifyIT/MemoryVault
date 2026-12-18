@@ -23,3 +23,4 @@ created: 2026-10-30
 2026-11-01 | junior | GPU render benchmark on Tolu's Surface Pro (tools/gpu-benchmark.mjs): real GPU (Iris Plus 640, ANGLE/Direct3D11), not software fallback. ~221ms/frame, no post chain. ThinkPad no longer a hard gate for prototyping | 003a7de
 2026-12-17 | junior | First video rendered (EP001 v1, 26 s) with a new render pipeline and a Sculta-made unicorn prop; uncommitted | n/a
 2026-12-18 | junior | Repository audit and proposed Blender studio architecture for the new direction (branch refactor/cinematic-video-studio, uncommitted) | n/a
+2026-12-18 | isaac | Scenes built live through Blender MCP instead of scripts; MCP for Blender 2.6.7 set up with telemetry off and safe mode on (uncommitted) | n/a
