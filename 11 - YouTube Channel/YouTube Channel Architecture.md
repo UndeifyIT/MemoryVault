@@ -4,11 +4,13 @@ project: youtube
 type: reference
 author: junior
 created: 2026-10-30
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 # YouTube Channel Architecture
 
 > Draft, not confirmed. The renderer is decided (see [[YouTube Channel Renderer Decision]]); the rest is Junior's proposal of 2026-10-30 and not locked.
+
+**Proposed replacement (2026-12-18):** a Blender, Node and FFmpeg studio; see `docs/architecture/REPOSITORY_AUDIT.md` in the repo and [[YouTube Channel Studio Direction Decision]] (draft). What follows describes the old Three.js system.
 
 How episodes get made: two characters and one set are built once in code with three.js, and each episode is a script and timeline that a Node pipeline renders frame by frame in headless Chrome and mixes into a vertical video.
 

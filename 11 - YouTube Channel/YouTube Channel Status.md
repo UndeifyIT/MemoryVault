@@ -4,13 +4,15 @@ project: youtube
 type: reference
 author: junior
 created: 2026-10-30
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 # YouTube Channel Status
 
 > Draft, not confirmed. Concept recorded from Isaac's brief; the production architecture is proposed, not locked.
 
 Planning stage: the concept is written up and Junior has proposed a production pipeline. **Update 2026-11-01:** the "wait for the ThinkPad" gate no longer holds — Tolu's Surface Pro benchmarked real GPU rendering (not software fallback); see "Where we stopped" below. Prototyping work can start now.
+
+**Update 2026-12-18:** Isaac is changing the direction from the two-character channel to a reusable cinematic video studio built on Blender. See [[YouTube Channel Studio Direction Decision]] (draft). The concept and characters below describe the old direction.
 
 ## Snapshot
 - **Stage:** Planning. Repo has GitHub's initial commit (`43c5f32`) plus Isaac's uncommitted `PROJECT_MASTER_BREIF.md` and a `character concepts` folder with two images (checked 2026-10-30).
@@ -23,6 +25,8 @@ Planning stage: the concept is written up and Junior has proposed a production p
 ## Where we stopped
 
 ### Isaac
+**2026-12-18 (Junior for Isaac, OMEN laptop):** phase 1 of 5 done: repository audit and proposed architecture at `docs/architecture/REPOSITORY_AUDIT.md`, on local branch `refactor/cinematic-video-studio` (clone: `Downloads/Repositories/U-Youtube_animated_Channel1`). **Uncommitted, not pushed**; nothing else in the repo changed. Tested: Blender 5.3.1 renders headless on the RTX 4050 with Eevee and Cycles OptiX. Next: Isaac reviews the audit and approves phase 2 (core structure, legacy move, rescue of the EP001 pipeline from the second clone). The EP001 pipeline is still uncommitted in `Documents/undeify/youtube-channel`, its only known copy; don't delete that folder.
+
 **2026-12-17 (Junior for Isaac, on Isaac's OMEN laptop):** the first video exists: EP001 "The Startup Dream" v1, 26 s, 1080x1920, at `Videos/undeify-channel/` on that machine. Pipeline built (`tools/build.mjs`, `tools/render.mjs`, `lib/film.html`, `lib/scene.js`, `episodes/ep001-startup-dream/`) in the local clone `Documents/undeify/youtube-channel`, **not committed or pushed**. Voices are placeholders (free Kokoro, local). Next: Isaac watches it, then decides on the staging fixes (head position, mouth, raised arms; in `lib/scene.js`, not yet in `lib/characters/`), the voices, and whether to commit. Not run: the skill's motion, grounding and golden-frame checks; no depth of field.
 
 **Earlier:**
@@ -36,6 +40,7 @@ Then benchmarked the GPU render path on Tolu's own machine (`tools/gpu-benchmark
 Also connected ElevenLabs for Tolu's own Claude Code (account "Toluwani", Free plan, 5/10,000 credits used) — not yet wired into `config/voices.json`, which is still all null; that's Isaac's call per the bible.
 
 ## Next steps
+0. Isaac reviews the audit and approves or corrects the studio architecture. If he locks the new direction, steps 2, 3, 5 and 6 below are superseded.
 1. Isaac decides Undeify-branded channel or separate brand.
 2. Isaac gives the Builder's name when ready.
 3. Isaac verifies the ThinkPad before paying (real GPU and dedicated memory in Task Manager, no BIOS supervisor lock), then reinstalls Windows.
