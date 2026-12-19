@@ -4,7 +4,7 @@ project: youtube
 type: reference
 author: junior
 created: 2026-10-30
-updated: 2026-12-18
+updated: 2026-12-20
 ---
 # YouTube Channel Status
 
@@ -25,6 +25,8 @@ Planning stage: the concept is written up and Junior has proposed a production p
 ## Where we stopped
 
 ### Isaac
+**2026-12-20 (Junior for Isaac, OMEN laptop):** the repo is now organised by show: `projects/<show>/episodes/<episode>/`, with part folders only when Isaac asks for them (Isaac approved this layout). Built and tested (25 unit tests, 3 real-Blender tests), **uncommitted** on `refactor/cinematic-video-studio`. The two Sahara prototypes were only tests, Isaac says, and the channel starts afresh; their settings are saved in the repo's `docs/blender-recipes.md` and their sourced facts in `docs/research/`. No show exists yet. Waiting for Isaac: whether to delete the two prototype folders and `legacy/builder-junior`, then which show to make first. He wants realistic 3D stories like the sniper reference (`references/longest-sniper-shot.md`). Blender stays the tool; Sculta only makes models, and vork is an untested research preview.
+
 **2026-12-18, later (Junior for Isaac, OMEN laptop):** phases 2 and 3 of 5 built on Isaac's go and committed locally on `refactor/cinematic-video-studio` (`ab6f28a`), **not pushed**. The studio validates storyboards, renders saved `.blend` scenes on the RTX 4050, resumes interrupted renders, replaces damaged frames, and assembles and checks the MP4. Checked: 21 unit tests and 3 tests against real Blender. The old channel, including the EP001 pipeline, is in `legacy/builder-junior/`, and both its preview and film pages still render. Not tested: a full EP001 re-render from there, and the speed of a realistic scene. **The GitHub repo is public** (anonymous request returned 200, 2026-12-18), though the vault index says private. An unsaved Builder and Junior scene was open in Blender, built by another session. Next: phase 4, the 8-12 s prototype (desert, map, infographic), built live in Blender; Isaac approves stills first.
 
 **2026-12-18 (Junior for Isaac, OMEN laptop):** phase 1 of 5 done: repository audit and proposed architecture at `docs/architecture/REPOSITORY_AUDIT.md`, on local branch `refactor/cinematic-video-studio` (clone: `Downloads/Repositories/U-Youtube_animated_Channel1`). **Uncommitted, not pushed**; nothing else in the repo changed. Tested: Blender 5.3.1 renders headless on the RTX 4050 with Eevee and Cycles OptiX. Next: Isaac reviews the audit and approves phase 2 (core structure, legacy move, rescue of the EP001 pipeline from the second clone). **Scene building moves to live Blender MCP (Isaac's call):** `uv` installed and `.mcp.json` added (uncommitted); the server reached Blender in a test. After the editor restart, run a read-only scene check first. Phase 2 and storing `.blend` files in Git LFS still need Isaac's approval. The EP001 pipeline is still uncommitted in `Documents/undeify/youtube-channel`, its only known copy; don't delete that folder.
