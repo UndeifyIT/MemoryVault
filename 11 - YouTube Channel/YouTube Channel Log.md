@@ -28,3 +28,5 @@ created: 2026-10-30
 2026-12-20 | isaac | Channel starts afresh: projects are shows, shows hold episodes, parts are optional; Sahara videos were only prototypes. Structure built and tested by Junior, uncommitted | n/a
 2026-12-20 | isaac | Chose the educational niche and, from three options, cybersecurity stories as the first show (draft decision, not locked) | n/a
 2026-12-20 | junior | Drafted show `breached` and episode 001 (Colonial Pipeline, one old account with only a password) in the repo, validated, uncommitted; needs primary-source check before publishing | n/a
+2026-12-20 | isaac | Pivot: daily cybersecurity and AI news explainers sourced from Hacker News and similar; asked to choose the tool (Blender, HyperFrames or Remotion) after the format | n/a
+2026-12-20 | junior | HyperFrames test of episode 001 built in about 17 minutes of work: 36.9 s 9:16 MP4, local voice, captions, rendered in 48.6 s on the GPU; one-time setup was 7 minutes. Check passes. Not yet reviewed by Isaac | n/a
