@@ -39,7 +39,7 @@ The detail for every item below is in [[NOW Status]], [[NOW Security Findings]] 
 - [ ] NOW capacity and beta timing: answer capacity and area (T1, T2); recruit founding posters at least 14 days before the beta (0007); set the beta start date once the build date is known (Isaac). See [[NOW Status]].
 
 #### Animation Studio
-- [ ] Animation Studio (new 2026-12-20): set a monthly tools budget, say whether it replaces or runs beside the cybersecurity show, and approve a private repo (Isaac); then Junior plans the character consistency and Japanese voice tests. See [[Animation Studio]].
+- [ ] Animation Studio: approve the script of the 2-minute thriller *The Forgetting Blade*, then generate the character and place images (Isaac); then Junior builds the rough cut. Still open: a private repo, a fluent Japanese reviewer, and whether it replaces or runs beside the cybersecurity show (Isaac). See [[Animation Studio]].
 
 #### YouTube Channel
 - [ ] YouTube Channel studio (new direction, 2026-12-18): first show chosen 2026-12-20 (cybersecurity stories, draft in [[YouTube Channel Niche Decision]]; episode 001 drafted in the repo, uncommitted). The studio and prototypes are built and pushed; the repo is now laid out by show, and the prototypes and old channel are removed (removal uncommitted). Choose the first show, lock or correct [[YouTube Channel Studio Direction Decision]], and decide whether the repo stays public (Isaac). The two items below belong to the old direction and may drop out.
