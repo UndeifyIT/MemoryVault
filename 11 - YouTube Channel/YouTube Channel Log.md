@@ -26,3 +26,5 @@ created: 2026-10-30
 2026-12-18 | isaac | Scenes built live through Blender MCP instead of scripts; MCP for Blender 2.6.7 set up with telemetry off and safe mode on (uncommitted) | n/a
 2026-12-18 | junior | Studio core and render pipeline built and tested (phases 2 and 3); old channel and EP001 pipeline moved to legacy/; found the GitHub repo is public. Committed locally, not pushed | ab6f28a
 2026-12-20 | isaac | Channel starts afresh: projects are shows, shows hold episodes, parts are optional; Sahara videos were only prototypes. Structure built and tested by Junior, uncommitted | n/a
+2026-12-20 | isaac | Chose the educational niche and, from three options, cybersecurity stories as the first show (draft decision, not locked) | n/a
+2026-12-20 | junior | Drafted show `breached` and episode 001 (Colonial Pipeline, one old account with only a password) in the repo, validated, uncommitted; needs primary-source check before publishing | n/a
